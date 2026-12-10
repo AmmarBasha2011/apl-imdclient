@@ -3,7 +3,7 @@
  "package": "imdclient",
  "version": "1.0.0",
  "title": "مكتبة imdclient للغة APL",
- "description": "مكتبة imdclient للغة APL. كلمات عربية للغة APL تلف حزمة imdclient.",
+ "description": "استقبال بيانات المحاكاة الجزيئية الحيّة بأسماء عربية: جلسات IMD وترويساتها.",
  "entry": "imdclient_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
